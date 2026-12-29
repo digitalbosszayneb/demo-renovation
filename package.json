@@ -1,0 +1,25 @@
+{
+  "name": "demo-renovation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Démonstration : site bilingue (FR/NL) pour une entreprise de rénovation. Site statique, configuration centralisée.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "serve": "node tools/serve.mjs",
+    "start": "node src/build.mjs && node tools/serve.mjs",
+    "test": "node src/build.mjs && node tests/run.mjs",
+    "captures": "node tools/captures.mjs"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.40.0",
+    "axe-core": "^4.10.0"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,771 @@
+{
+  "meta": {
+    "htmlLang": "fr-BE",
+    "locale": "fr-BE",
+    "name": "Français",
+    "short": "FR",
+    "tagline": "Rénovation d'intérieur · Anvers",
+    "pages": {
+      "home": {
+        "title": "Rénovation d'intérieur à Anvers",
+        "desc": "Cuisines, salles de bains et rénovations complètes à Anvers et environs. Un interlocuteur unique, un planning tenu, une finition soignée. Site de démonstration."
+      },
+      "services": {
+        "title": "Nos services de rénovation",
+        "desc": "Salles de bains, cuisines, peinture et sols, isolation et extension, électricité et plomberie, rénovation clés en main."
+      },
+      "projects": {
+        "title": "Nos réalisations",
+        "desc": "Découvrez des cuisines, salles de bains et rénovations complètes réalisées à Anvers et environs (exemples fictifs de démonstration)."
+      },
+      "estimate": {
+        "title": "Estimer le budget de vos travaux",
+        "desc": "Simulez en 1 minute une fourchette de budget pour votre projet de rénovation. Estimation indicative, sans engagement."
+      },
+      "quote": {
+        "title": "Demander un devis gratuit",
+        "desc": "Décrivez votre projet en 3 étapes. Démonstration : aucune donnée n'est envoyée ni enregistrée."
+      },
+      "about": {
+        "title": "À propos",
+        "desc": "Notre façon de travailler : précision, transparence et respect de votre maison. Entreprise fictive de démonstration."
+      },
+      "contact": {
+        "title": "Contact",
+        "desc": "Contactez Atelier Marbrun, entreprise fictive de démonstration à Anvers."
+      },
+      "legal": {
+        "title": "Mentions légales",
+        "desc": "Mentions légales indicatives (droit belge) pour le site de démonstration."
+      },
+      "custom": {
+        "title": "Votre site, à l'image de votre entreprise",
+        "desc": "Logo, couleurs, photos, services, langues, coordonnées : tout ce que nous personnalisons pour créer un site comme celui-ci pour votre entreprise."
+      }
+    },
+    "slugs": {
+      "services": "services",
+      "projects": "realisations",
+      "estimate": "estimation",
+      "quote": "devis",
+      "about": "a-propos",
+      "contact": "contact",
+      "legal": "mentions-legales",
+      "custom": "votre-site"
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "projects": "Réalisations",
+    "estimate": "Estimation",
+    "quote": "Demander un devis",
+    "about": "À propos",
+    "contact": "Contact",
+    "custom": "Votre site",
+    "legal": "Mentions légales"
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "menu": "Menu",
+    "close": "Fermer",
+    "call": "Appeler",
+    "quoteShort": "Devis gratuit",
+    "next": "Suivant",
+    "prev": "Précédent",
+    "back": "Retour",
+    "send": "Envoyer",
+    "before": "Avant",
+    "after": "Après",
+    "photoSlot": "Photo à venir",
+    "viewAll": "Voir toutes les réalisations",
+    "discover": "Découvrir",
+    "langSwitch": "Changer de langue",
+    "toTop": "Haut de page",
+    "sliderLabel": "Comparer avant et après : faites glisser le curseur",
+    "open": "Agrandir",
+    "all": "Tout",
+    "mainNav": "Navigation principale",
+    "footerNav": "Navigation de pied de page",
+    "breadcrumbHome": "Accueil"
+  },
+  "demo": {
+    "bannerShort": "Démo · données fictives",
+    "banner": "Site de démonstration · entreprise, données et avis fictifs",
+    "cta": "Je souhaite un site similaire",
+    "chip": "Fictif",
+    "chipExample": "Exemple",
+    "chipTitle": "Donnée fictive, à remplacer pour un vrai client",
+    "photoNote": "Photo fictive",
+    "madeBy": "Démonstration réalisée par"
+  },
+  "hero": {
+    "eyebrow": "Rénovation d'intérieur · Anvers et environs",
+    "title": "Votre intérieur, rénové avec <em>exigence</em>.",
+    "lead": "Cuisines, salles de bains, rénovations complètes : un interlocuteur unique, un planning tenu et une finition irréprochable, du premier croquis à la remise des clés.",
+    "ctaQuote": "Demander un devis gratuit",
+    "ctaEstimate": "Estimer mon budget",
+    "stats": [
+      {
+        "n": "15",
+        "l": "ans d'expérience"
+      },
+      {
+        "n": "240+",
+        "l": "chantiers livrés"
+      },
+      {
+        "n": "4,9/5",
+        "l": "satisfaction clients"
+      }
+    ],
+    "card": {
+      "k": "Prochaine visite possible",
+      "v": "sous 5 jours ouvrables"
+    },
+    "photoAlt": "Intérieur rénové : cuisine en chêne et pierre naturelle"
+  },
+  "trust": [
+    {
+      "icon": "visit",
+      "t": "Visite et devis gratuits",
+      "d": "Sans engagement, réponse sous 48 h."
+    },
+    {
+      "icon": "person",
+      "t": "Un interlocuteur unique",
+      "d": "Un chef de projet de A à Z."
+    },
+    {
+      "icon": "calendar",
+      "t": "Planning et budget suivis",
+      "d": "Un point chaque semaine, zéro surprise."
+    },
+    {
+      "icon": "shield",
+      "t": "Garanties et assurances",
+      "d": "Vos justificatifs réels s'affichent ici.",
+      "example": true
+    }
+  ],
+  "services": {
+    "eyebrow": "Nos métiers",
+    "title": "Tout ce qu'il faut pour <em>transformer</em> votre intérieur",
+    "lead": "Un seul interlocuteur coordonne les artisans, les matériaux et le calendrier.",
+    "learn": "Voir le détail",
+    "items": [
+      {
+        "id": "bathroom",
+        "icon": "bath",
+        "title": "Salles de bains",
+        "summary": "Douche à l'italienne, meubles sur mesure, carrelage grand format : des pièces d'eau pensées pour durer.",
+        "bullets": [
+          "Douche à l'italienne et robinetterie encastrée",
+          "Carrelage et faïence grand format",
+          "Meuble vasque sur mesure",
+          "Ventilation, chauffage au sol et éclairage"
+        ]
+      },
+      {
+        "id": "kitchen",
+        "icon": "kitchen",
+        "title": "Cuisines",
+        "summary": "Plans de travail en pierre, îlots, rangements invisibles : une cuisine belle et vraiment pratique.",
+        "bullets": [
+          "Conception 3D et choix des matériaux",
+          "Plan de travail pierre, quartz ou bois",
+          "Électroménager intégré",
+          "Électricité, plomberie et hotte incluses"
+        ]
+      },
+      {
+        "id": "finishing",
+        "icon": "paint",
+        "title": "Peinture & sols",
+        "summary": "Parquet, béton ciré, enduits décoratifs : la finition qui change tout.",
+        "bullets": [
+          "Parquet massif ou contrecollé",
+          "Béton ciré et résines",
+          "Enduits à la chaux et peinture",
+          "Plinthes et menuiseries sur mesure"
+        ]
+      },
+      {
+        "id": "extension",
+        "icon": "house",
+        "title": "Isolation & extension",
+        "summary": "Plus d'espace, moins de pertes d'énergie : extension, surélévation et isolation de toiture ou de façade.",
+        "bullets": [
+          "Extension et surélévation",
+          "Isolation de toiture et de façade",
+          "Châssis et baies vitrées",
+          "Démarches urbanistiques accompagnées"
+        ]
+      },
+      {
+        "id": "technical",
+        "icon": "bolt",
+        "title": "Électricité & plomberie",
+        "summary": "Mise aux normes, tableaux, chauffage et domotique : l'invisible qui fait la qualité.",
+        "bullets": [
+          "Mise en conformité électrique",
+          "Nouveaux circuits et domotique",
+          "Plomberie et chauffage",
+          "Ventilation et pompe à chaleur"
+        ]
+      },
+      {
+        "id": "full",
+        "icon": "key",
+        "title": "Rénovation complète",
+        "summary": "Du gros œuvre aux finitions, un projet clés en main coordonné par un seul chef de projet.",
+        "bullets": [
+          "Étude, plans et devis détaillé",
+          "Coordination de tous les corps de métier",
+          "Suivi hebdomadaire et photos du chantier",
+          "Réception et remise des clés"
+        ]
+      }
+    ],
+    "pageLead": "Six métiers, une seule équipe. Chaque chantier est suivi par un chef de projet qui reste votre interlocuteur du premier rendez-vous à la réception.",
+    "areasTitle": "Nous intervenons à Anvers et dans sa périphérie",
+    "areasText": "Zone d'intervention (exemple) :",
+    "included": "Inclus"
+  },
+  "projectsSection": {
+    "eyebrow": "Réalisations",
+    "title": "Des projets qui <em>ressemblent</em> à ceux qui y vivent",
+    "lead": "Quelques exemples de chantiers récents. Cliquez pour les agrandir, faites glisser pour comparer avant et après.",
+    "slider": "Avant / après",
+    "filters": {
+      "all": "Tout",
+      "kitchen": "Cuisines",
+      "bathroom": "Salles de bains",
+      "living": "Séjours",
+      "full": "Rénovations complètes"
+    },
+    "fictiveNote": "Toutes les réalisations présentées sont fictives et servent uniquement de démonstration.",
+    "pageLead": "Cuisines, salles de bains, séjours et rénovations complètes. Filtrez, agrandissez, comparez l'avant et l'après.",
+    "items": {
+      "berchem-keuken": {
+        "title": "Cuisine en chêne et pierre naturelle",
+        "place": "Berchem",
+        "summary": "Îlot central, plan de travail en pierre, rangements intégrés jusqu'au plafond."
+      },
+      "borgerhout-bad": {
+        "title": "Salle de bains minérale",
+        "place": "Borgerhout",
+        "summary": "Douche à l'italienne, carrelage grand format et meuble vasque sur mesure."
+      },
+      "zurenborg-woning": {
+        "title": "Maison de maître, rénovation complète",
+        "place": "Zurenborg",
+        "summary": "Les moulures d'origine conservées, les réseaux et les volumes entièrement repensés."
+      },
+      "deurne-living": {
+        "title": "Séjour lumineux et bibliothèque sur mesure",
+        "place": "Deurne",
+        "summary": "Enduit à la chaux, parquet clair et menuiserie intégrée."
+      },
+      "wilrijk-bad": {
+        "title": "Salle d'eau sombre et élégante",
+        "place": "Wilrijk",
+        "summary": "Ardoise, laiton brossé et éclairage indirect."
+      },
+      "mortsel-keuken": {
+        "title": "Cuisine sauge et laiton",
+        "place": "Mortsel",
+        "summary": "Façades mates vert sauge, poignées en laiton, crédence en zellige."
+      },
+      "hoboken-loft": {
+        "title": "Loft : de l'atelier à l'habitation",
+        "place": "Hoboken",
+        "summary": "Verrière sur mesure, béton ciré et mezzanine en acier."
+      },
+      "edegem-living": {
+        "title": "Salon et cheminée remise à neuf",
+        "place": "Edegem",
+        "summary": "Parquet à bâtons rompus, peinture minérale et éclairage sur rail."
+      }
+    },
+    "compareTitle": "Avant et après, <em>d'un geste</em>",
+    "compareLead": "Faites glisser le curseur pour comparer."
+  },
+  "process": {
+    "eyebrow": "Comment ça se passe",
+    "title": "Un chantier <em>serein</em>, en quatre étapes",
+    "steps": [
+      {
+        "t": "Visite et écoute",
+        "d": "Nous venons chez vous, mesurons, écoutons vos envies et vos contraintes. C'est gratuit et sans engagement."
+      },
+      {
+        "t": "Plan et devis détaillé",
+        "d": "Vous recevez un plan, une sélection de matériaux et un devis poste par poste, clair et comparable."
+      },
+      {
+        "t": "Chantier suivi",
+        "d": "Un chef de projet coordonne les artisans. Chaque semaine, un point et des photos de l'avancement."
+      },
+      {
+        "t": "Réception et remise des clés",
+        "d": "Nous contrôlons chaque détail avec vous, levons les réserves et vous remettons un dossier complet."
+      }
+    ]
+  },
+  "estimatorBand": {
+    "eyebrow": "Estimateur de budget",
+    "title": "Quel budget pour votre projet ? Réponse en <em>1 minute</em>.",
+    "text": "Choisissez votre projet, la surface et le niveau de finition : une fourchette indicative s'affiche immédiatement.",
+    "cta": "Estimer mon budget"
+  },
+  "testimonials": {
+    "eyebrow": "Avis clients",
+    "title": "Ce que disent <em>nos clients</em>",
+    "fictiveNote": "Témoignages fictifs, rédigés pour la démonstration.",
+    "items": [
+      {
+        "name": "Sofie V.",
+        "place": "Borgerhout",
+        "project": "Salle de bains",
+        "text": "Planning tenu à la lettre et un chef de projet toujours joignable. Notre salle de bains est exactement celle que nous avions imaginée."
+      },
+      {
+        "name": "Karim et Lotte",
+        "place": "Berchem",
+        "project": "Cuisine",
+        "text": "Le devis était clair, sans mauvaise surprise. Les artisans ont laissé la maison propre chaque soir : on ne s'y attendait pas."
+      },
+      {
+        "name": "Jean-Marc D.",
+        "place": "Deurne",
+        "project": "Rénovation complète",
+        "text": "Six mois de travaux sans stress. Les photos hebdomadaires nous ont permis de suivre à distance, même en voyage."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions fréquentes",
+    "title": "Vous vous demandez peut-être…",
+    "items": [
+      {
+        "q": "La visite et le devis sont-ils vraiment gratuits ?",
+        "a": "Oui. Nous nous déplaçons, prenons les mesures et vous remettons un devis détaillé sans aucun engagement."
+      },
+      {
+        "q": "Sous quel délai recevrai-je mon devis ?",
+        "a": "Comptez en général 5 à 10 jours ouvrables après la visite, selon la taille du projet."
+      },
+      {
+        "q": "Combien de temps dure une rénovation de salle de bains ?",
+        "a": "En moyenne 3 à 5 semaines, de la démolition à la finition. Le planning précis figure dans votre devis."
+      },
+      {
+        "q": "Existe-t-il un taux de TVA réduit pour la rénovation ?",
+        "a": "En Belgique, un taux réduit de 6 % peut s'appliquer à la rénovation d'habitations de plus de 10 ans, sous conditions. Nous vérifions votre situation au moment du devis."
+      },
+      {
+        "q": "Pouvons-nous rester dans la maison pendant les travaux ?",
+        "a": "Souvent oui, pour des chantiers par zones. Nous planifions les étapes pour préserver au maximum votre confort, et nous vous disons honnêtement quand ce n'est pas réaliste."
+      },
+      {
+        "q": "Vous occupez-vous des démarches administratives ?",
+        "a": "Nous vous accompagnons pour les démarches urbanistiques lorsque votre projet en nécessite, et nous vous indiquons les aides disponibles."
+      }
+    ],
+    "demoNote": "Réponses données à titre d'exemple pour la démonstration."
+  },
+  "ctaBand": {
+    "title": "Parlons de votre <em>projet</em>.",
+    "text": "Un premier échange suffit pour savoir si nous sommes faits pour travailler ensemble.",
+    "primary": "Demander un devis gratuit",
+    "secondary": "Appeler"
+  },
+  "estimator": {
+    "eyebrow": "Estimateur de budget",
+    "title": "Estimez le budget de vos <em>travaux</em>",
+    "lead": "Quatre choix, une fourchette indicative. Les montants sont fictifs et ne constituent pas une offre.",
+    "stepType": "1. Quel est votre projet ?",
+    "stepArea": "2. Quelle surface ?",
+    "stepFinish": "3. Quel niveau de finition ?",
+    "stepOptions": "4. Besoin de plus ?",
+    "areaUnit": "m²",
+    "types": {
+      "bathroom": "Salle de bains",
+      "kitchen": "Cuisine",
+      "finishing": "Peinture et sols",
+      "extension": "Isolation et extension",
+      "technical": "Électricité et plomberie",
+      "full": "Rénovation complète"
+    },
+    "finishes": {
+      "essential": {
+        "t": "Essentiel",
+        "d": "Matériaux sobres, bon rapport qualité-prix"
+      },
+      "comfort": {
+        "t": "Confort",
+        "d": "Matériaux de qualité, finitions soignées"
+      },
+      "premium": {
+        "t": "Premium",
+        "d": "Pierre, bois massif, sur mesure"
+      }
+    },
+    "options": {
+      "demolition": "Démolition et évacuation",
+      "electrical": "Remise aux normes électriques",
+      "plumbing": "Remplacement de la plomberie",
+      "design": "Plans 3D et architecte d'intérieur"
+    },
+    "resultTitle": "Votre estimation indicative",
+    "resultFrom": "entre",
+    "resultTo": "et",
+    "summary": "Récapitulatif",
+    "disclaimer": "Estimation indicative et fictive, hors mobilier, électroménager et TVA selon votre situation. Elle ne remplace pas un devis établi après visite.",
+    "cta": "Recevoir un devis précis",
+    "ctaHint": "Votre estimation sera reportée dans la demande de devis.",
+    "reset": "Recommencer"
+  },
+  "quote": {
+    "eyebrow": "Devis gratuit",
+    "title": "Décrivez-nous votre <em>projet</em>",
+    "lead": "Trois étapes, deux minutes. Nous revenons vers vous sous 48 h (démonstration : aucune demande n'est réellement envoyée).",
+    "demoWarn": "Démonstration : ne saisissez pas de vraies données personnelles. Rien n'est envoyé ni enregistré.",
+    "steps": [
+      "Projet",
+      "Détails",
+      "Coordonnées"
+    ],
+    "stepOf": "Étape {n} sur {total}",
+    "fields": {
+      "type": "Type de projet",
+      "typePh": "Choisissez…",
+      "property": "Type de bien",
+      "properties": {
+        "apartment": "Appartement",
+        "house": "Maison",
+        "other": "Autre"
+      },
+      "age": "Ancienneté du logement",
+      "ages": {
+        "new": "Moins de 10 ans",
+        "old": "Plus de 10 ans",
+        "unknown": "Je ne sais pas"
+      },
+      "postal": "Code postal",
+      "postalHelp": "4 chiffres, par exemple 2000",
+      "timing": "Quand souhaitez-vous commencer ?",
+      "timings": {
+        "asap": "Dès que possible",
+        "q1": "Dans 1 à 3 mois",
+        "q2": "Dans 3 à 6 mois",
+        "flex": "Je suis flexible"
+      },
+      "budget": "Budget envisagé",
+      "budgets": {
+        "lt10": "Moins de 10 000 €",
+        "10to25": "10 000 à 25 000 €",
+        "25to60": "25 000 à 60 000 €",
+        "gt60": "Plus de 60 000 €",
+        "unknown": "Je ne sais pas encore"
+      },
+      "description": "Décrivez votre projet",
+      "descriptionPh": "Pièces concernées, envies, contraintes…",
+      "name": "Nom et prénom",
+      "email": "Adresse e-mail",
+      "phone": "Téléphone (facultatif)",
+      "phoneHelp": "Format belge, par exemple 0470 00 00 00",
+      "consent": "Je comprends qu'il s'agit d'une démonstration : aucune donnée n'est envoyée."
+    },
+    "errors": {
+      "required": "Ce champ est obligatoire.",
+      "postal": "Saisissez un code postal belge à 4 chiffres.",
+      "email": "Saisissez une adresse e-mail valide.",
+      "phone": "Saisissez un numéro belge valide ou laissez vide.",
+      "short": "Quelques mots de plus, s'il vous plaît (10 caractères minimum).",
+      "consent": "Veuillez cocher la case pour continuer."
+    },
+    "recapTitle": "Récapitulatif de votre demande",
+    "submit": "Envoyer ma demande",
+    "doneTitle": "Merci, votre demande est prête (simulation)",
+    "doneText": "Dans un vrai site, nous vous répondrions sous 48 h. Ici, rien n'a été envoyé et aucune donnée n'a été conservée.",
+    "reference": "Référence de démonstration",
+    "again": "Faire une nouvelle demande",
+    "fromEstimate": "Estimation reportée : {range}",
+    "labels": {
+      "type": "Projet",
+      "property": "Bien",
+      "age": "Logement",
+      "postal": "Code postal",
+      "timing": "Début",
+      "budget": "Budget",
+      "description": "Description",
+      "name": "Nom",
+      "email": "E-mail",
+      "phone": "Téléphone"
+    }
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Une équipe qui aime <em>le travail bien fait</em>",
+    "story": [
+      "Atelier Marbrun est une entreprise fictive, imaginée pour cette démonstration. Voici comment pourrait se présenter une vraie entreprise de rénovation sur son site : son histoire, ses valeurs, sa façon de travailler.",
+      "Fondée à Anvers par des artisans passionnés, l'entreprise réunit menuisiers, carreleurs, électriciens et plombiers autour d'un même principe : un chantier propre, un budget respecté et un résultat dont on est fier."
+    ],
+    "foundedLabel": "Fondée en",
+    "values": [
+      {
+        "t": "Précision",
+        "d": "Des mesures vérifiées deux fois, des finitions contrôlées avec vous avant la réception."
+      },
+      {
+        "t": "Transparence",
+        "d": "Un devis poste par poste, des points hebdomadaires, aucune mauvaise surprise sur la facture."
+      },
+      {
+        "t": "Respect de votre maison",
+        "d": "Protection des sols, chantier propre chaque soir, horaires respectés."
+      }
+    ],
+    "teamTitle": "L'équipe",
+    "team": [
+      {
+        "n": "Jan Peeters",
+        "r": "Gérant et chef de projet",
+        "i": "JP"
+      },
+      {
+        "n": "Mehdi Bakker",
+        "r": "Conducteur de travaux",
+        "i": "MB"
+      },
+      {
+        "n": "Elise Claes",
+        "r": "Architecte d'intérieur",
+        "i": "EC"
+      }
+    ],
+    "teamNote": "Équipe fictive, noms inventés pour la démonstration."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Nous sommes à <em>votre écoute</em>",
+    "lead": "Une question, un projet, une visite à planifier : écrivez-nous ou appelez-nous.",
+    "details": "Coordonnées",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "address": "Adresse",
+    "hours": "Horaires",
+    "hoursLines": [
+      "Lundi au vendredi : 8 h – 17 h",
+      "Samedi : sur rendez-vous",
+      "Dimanche : fermé"
+    ],
+    "areas": "Zone d'intervention",
+    "formTitle": "Écrivez-nous",
+    "name": "Nom",
+    "email2": "Adresse e-mail",
+    "message": "Votre message",
+    "send": "Envoyer le message",
+    "demoWarn": "Démonstration : ne saisissez pas de vraies données personnelles. Rien n'est envoyé.",
+    "doneTitle": "Message simulé, merci !",
+    "doneText": "Dans un vrai site, votre message serait envoyé à l'entreprise. Ici, rien n'a quitté votre navigateur.",
+    "errors": {
+      "required": "Ce champ est obligatoire.",
+      "email": "Saisissez une adresse e-mail valide.",
+      "short": "Quelques mots de plus, s'il vous plaît."
+    }
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "note": "Texte indicatif pour la démonstration, rédigé pour le contexte belge. Il ne constitue pas un avis juridique : chaque entreprise doit le faire valider et le compléter avec ses propres informations.",
+    "sections": [
+      {
+        "t": "Éditeur du site",
+        "p": [
+          "{legalName}, société fictive.",
+          "Siège : {address}.",
+          "Numéro d'entreprise (BCE/KBO) : {vat} (fictif).",
+          "Contact : {email}, {phone}."
+        ]
+      },
+      {
+        "t": "Nature de ce site",
+        "p": [
+          "Ce site est une démonstration réalisée par {agency}. L'entreprise, les coordonnées, les réalisations, les avis, les chiffres, les garanties et les tarifs présentés sont fictifs. Aucune certification, garantie ou qualification professionnelle n'est revendiquée."
+        ]
+      },
+      {
+        "t": "Hébergement",
+        "p": [
+          "Démonstration hébergée sur GitHub Pages (GitHub, Inc.). Pour un site client, l'hébergeur et ses coordonnées doivent être indiqués ici."
+        ]
+      },
+      {
+        "t": "Propriété intellectuelle",
+        "p": [
+          "Les textes, la mise en page et le code de cette démonstration sont la propriété de {agency}. Les polices Fraunces et Inter sont distribuées sous licence SIL Open Font License 1.1."
+        ]
+      },
+      {
+        "t": "Données personnelles",
+        "p": [
+          "Cette démonstration ne collecte, n'enregistre et ne transmet aucune donnée personnelle : les formulaires fonctionnent uniquement dans votre navigateur et n'envoient rien.",
+          "Pour un site réel, cette section doit indiquer le responsable du traitement, les finalités, la durée de conservation, vos droits (accès, rectification, effacement) et la possibilité d'introduire une réclamation auprès de l'Autorité de protection des données (autoriteprotectiondonnees.be), conformément au RGPD."
+        ]
+      },
+      {
+        "t": "Cookies",
+        "p": [
+          "Ce site n'utilise aucun cookie ni aucun traceur. Si un client souhaite des statistiques de fréquentation, un bandeau de consentement adapté devra être ajouté."
+        ]
+      },
+      {
+        "t": "Responsabilité et droit applicable",
+        "p": [
+          "Les informations de ce site sont données à titre d'illustration. Pour un site réel, les conditions applicables et la juridiction compétente doivent être précisées, dans le respect du droit belge (notamment les obligations d'information du Code de droit économique)."
+        ]
+      }
+    ]
+  },
+  "custom": {
+    "eyebrow": "Votre site",
+    "title": "Cette démonstration, à <em>l'image de votre entreprise</em>",
+    "lead": "Atelier Marbrun n'existe pas. Mais votre entreprise, oui : nous lui donnons un site aussi soigné, bilingue et prêt à convaincre vos futurs clients.",
+    "ctaTitle": "Je souhaite un site similaire",
+    "whatTitle": "Ce que nous personnalisons",
+    "whatLead": "Tout est piloté par un seul fichier de configuration : les changements sont rapides et sûrs.",
+    "what": [
+      {
+        "icon": "logo",
+        "t": "Logo et identité",
+        "d": "Votre logo, votre nom, vos polices et votre ton."
+      },
+      {
+        "icon": "palette",
+        "t": "Couleurs",
+        "d": "Une palette à vos couleurs, avec des contrastes lisibles sur téléphone."
+      },
+      {
+        "icon": "photo",
+        "t": "Photos",
+        "d": "Vos vraies réalisations, optimisées pour charger vite sur mobile."
+      },
+      {
+        "icon": "tools",
+        "t": "Services et réalisations",
+        "d": "Vos métiers, vos projets, vos avis clients et votre FAQ."
+      },
+      {
+        "icon": "globe",
+        "t": "Langues",
+        "d": "Français, néerlandais, anglais… avec un sélecteur de langue."
+      },
+      {
+        "icon": "pin",
+        "t": "Coordonnées et zone",
+        "d": "Adresse, horaires, zone d'intervention, mentions légales adaptées."
+      },
+      {
+        "icon": "calc",
+        "t": "Estimateur",
+        "d": "Vos vrais tarifs ou fourchettes, ou bien sans estimateur."
+      },
+      {
+        "icon": "form",
+        "t": "Formulaires",
+        "d": "Connectés à votre e-mail ou à un outil de gestion de contacts."
+      }
+    ],
+    "tableTitle": "En démonstration, et sur un vrai site",
+    "tableLead": "Soyons clairs sur ce qui est simulé ici et sur ce qui demande un hébergement professionnel ou un serveur pour fonctionner réellement.",
+    "tableHead": [
+      "Fonction",
+      "Dans cette démonstration",
+      "Sur un vrai site"
+    ],
+    "table": [
+      {
+        "f": "Pages, langues, design, photos",
+        "d": "Fonctionne réellement (site statique).",
+        "p": "Identique, avec vos contenus.",
+        "ok": true
+      },
+      {
+        "f": "Estimateur de budget",
+        "d": "Calcule réellement, avec des tarifs fictifs.",
+        "p": "Identique, avec vos tarifs.",
+        "ok": true
+      },
+      {
+        "f": "Demande de devis et formulaire de contact",
+        "d": "Simulés : rien n'est envoyé ni enregistré.",
+        "p": "Nécessite un service d'envoi (e-mail) ou un serveur ; une solution gratuite limitée existe pour de petits volumes, les services professionnels sont payants.",
+        "ok": false
+      },
+      {
+        "f": "Photos et avis",
+        "d": "Cadres à remplir, avis fictifs.",
+        "p": "Vos photos et vos vrais avis clients (avec accord).",
+        "ok": true
+      },
+      {
+        "f": "Adresse du site",
+        "d": "Adresse gratuite en github.io.",
+        "p": "Nom de domaine à vous (abonnement annuel, payant).",
+        "ok": false
+      },
+      {
+        "f": "Statistiques de visite",
+        "d": "Aucune, aucun cookie.",
+        "p": "Optionnelles, avec bandeau de consentement si nécessaire.",
+        "ok": true
+      },
+      {
+        "f": "Prise de rendez-vous, paiement, espace client",
+        "d": "Non inclus dans cette démonstration.",
+        "p": "Nécessite un service ou un serveur dédié (autre démonstration du portfolio).",
+        "ok": false
+      }
+    ],
+    "stepsTitle": "Comment nous travaillons ensemble",
+    "steps": [
+      {
+        "t": "On parle de votre activité",
+        "d": "Vos services, vos clients, ce qui vous distingue."
+      },
+      {
+        "t": "On personnalise la base",
+        "d": "Votre identité, vos textes, vos photos, vos langues."
+      },
+      {
+        "t": "Vous validez, on met en ligne",
+        "d": "Vous relisez, nous ajustons, puis nous publions."
+      }
+    ],
+    "contactTitle": "Parlons de votre site",
+    "contactLead": "Choisissez le canal qui vous convient.",
+    "contactNone": "Les coordonnées de l'agence seront bientôt disponibles ici.",
+    "channels": {
+      "email": "Écrire un e-mail",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "phone": "Téléphone",
+      "url": "Ouvrir le formulaire de contact"
+    }
+  },
+  "footer": {
+    "about": "Rénovation d'intérieur à Anvers et environs. Entreprise fictive de démonstration.",
+    "explore": "Explorer",
+    "contactTitle": "Contact",
+    "legal": "Mentions légales",
+    "rights": "Tous droits réservés.",
+    "demoLine": "Site de démonstration : l'entreprise, les coordonnées, les réalisations, les avis et les chiffres sont fictifs."
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "La page demandée n'existe pas ou a été déplacée.",
+    "home": "Retour à l'accueil"
+  }
+}

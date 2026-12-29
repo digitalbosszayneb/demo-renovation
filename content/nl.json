@@ -1,0 +1,771 @@
+{
+  "meta": {
+    "htmlLang": "nl-BE",
+    "locale": "nl-BE",
+    "name": "Nederlands",
+    "short": "NL",
+    "tagline": "Interieurrenovatie · Antwerpen",
+    "pages": {
+      "home": {
+        "title": "Interieurrenovatie in Antwerpen",
+        "desc": "Keukens, badkamers en totaalrenovaties in Antwerpen en omgeving. Eén aanspreekpunt, een strakke planning en een verzorgde afwerking. Demonstratiewebsite."
+      },
+      "services": {
+        "title": "Onze renovatiediensten",
+        "desc": "Badkamers, keukens, schilderwerk en vloeren, isolatie en uitbreiding, elektriciteit en sanitair, totaalrenovatie."
+      },
+      "projects": {
+        "title": "Onze realisaties",
+        "desc": "Ontdek keukens, badkamers en totaalrenovaties in Antwerpen en omgeving (fictieve voorbeelden ter demonstratie)."
+      },
+      "estimate": {
+        "title": "Raam het budget voor uw werken",
+        "desc": "Simuleer in 1 minuut een budgetvork voor uw renovatieproject. Indicatieve raming, vrijblijvend."
+      },
+      "quote": {
+        "title": "Vraag een gratis offerte aan",
+        "desc": "Beschrijf uw project in 3 stappen. Demonstratie: er worden geen gegevens verzonden of bewaard."
+      },
+      "about": {
+        "title": "Over ons",
+        "desc": "Onze manier van werken: nauwkeurigheid, transparantie en respect voor uw woning. Fictief demonstratiebedrijf."
+      },
+      "contact": {
+        "title": "Contact",
+        "desc": "Contacteer Atelier Marbrun, fictief demonstratiebedrijf in Antwerpen."
+      },
+      "legal": {
+        "title": "Juridische informatie",
+        "desc": "Indicatieve juridische informatie (Belgisch recht) voor de demonstratiewebsite."
+      },
+      "custom": {
+        "title": "Uw website, in het beeld van uw bedrijf",
+        "desc": "Logo, kleuren, foto's, diensten, talen, contactgegevens: alles wat we aanpassen om een website als deze voor uw bedrijf te maken."
+      }
+    },
+    "slugs": {
+      "services": "diensten",
+      "projects": "realisaties",
+      "estimate": "raming",
+      "quote": "offerte",
+      "about": "over-ons",
+      "contact": "contact",
+      "legal": "juridische-info",
+      "custom": "uw-website"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Diensten",
+    "projects": "Realisaties",
+    "estimate": "Raming",
+    "quote": "Offerte aanvragen",
+    "about": "Over ons",
+    "contact": "Contact",
+    "custom": "Uw website",
+    "legal": "Juridische informatie"
+  },
+  "ui": {
+    "skip": "Naar de inhoud",
+    "menu": "Menu",
+    "close": "Sluiten",
+    "call": "Bellen",
+    "quoteShort": "Gratis offerte",
+    "next": "Volgende",
+    "prev": "Vorige",
+    "back": "Terug",
+    "send": "Verzenden",
+    "before": "Voor",
+    "after": "Na",
+    "photoSlot": "Foto volgt",
+    "viewAll": "Bekijk alle realisaties",
+    "discover": "Ontdekken",
+    "langSwitch": "Taal wijzigen",
+    "toTop": "Naar boven",
+    "sliderLabel": "Vergelijk voor en na: sleep de schuifregelaar",
+    "open": "Vergroten",
+    "all": "Alles",
+    "mainNav": "Hoofdnavigatie",
+    "footerNav": "Navigatie onderaan",
+    "breadcrumbHome": "Home"
+  },
+  "demo": {
+    "bannerShort": "Demo · fictieve gegevens",
+    "banner": "Demonstratiewebsite · fictief bedrijf, fictieve gegevens en reviews",
+    "cta": "Ik wil een gelijkaardige website",
+    "chip": "Fictief",
+    "chipExample": "Voorbeeld",
+    "chipTitle": "Fictief gegeven, te vervangen voor een echte klant",
+    "photoNote": "Fictieve foto",
+    "madeBy": "Demonstratie gemaakt door"
+  },
+  "hero": {
+    "eyebrow": "Interieurrenovatie · Antwerpen en omgeving",
+    "title": "Uw interieur, vernieuwd met <em>vakmanschap</em>.",
+    "lead": "Keukens, badkamers, totaalrenovaties: één aanspreekpunt, een planning die klopt en een onberispelijke afwerking, van de eerste schets tot de sleuteloverdracht.",
+    "ctaQuote": "Vraag een gratis offerte aan",
+    "ctaEstimate": "Raam mijn budget",
+    "stats": [
+      {
+        "n": "15",
+        "l": "jaar ervaring"
+      },
+      {
+        "n": "240+",
+        "l": "opgeleverde werven"
+      },
+      {
+        "n": "4,9/5",
+        "l": "klanttevredenheid"
+      }
+    ],
+    "card": {
+      "k": "Eerstvolgende plaatsbezoek",
+      "v": "binnen 5 werkdagen"
+    },
+    "photoAlt": "Gerenoveerd interieur: keuken in eik en natuursteen"
+  },
+  "trust": [
+    {
+      "icon": "visit",
+      "t": "Gratis plaatsbezoek en offerte",
+      "d": "Vrijblijvend, antwoord binnen 48 u."
+    },
+    {
+      "icon": "person",
+      "t": "Eén aanspreekpunt",
+      "d": "Eén projectleider van A tot Z."
+    },
+    {
+      "icon": "calendar",
+      "t": "Planning en budget onder controle",
+      "d": "Elke week een overleg, geen verrassingen."
+    },
+    {
+      "icon": "shield",
+      "t": "Waarborgen en verzekeringen",
+      "d": "Hier verschijnen uw echte bewijsstukken.",
+      "example": true
+    }
+  ],
+  "services": {
+    "eyebrow": "Onze vakgebieden",
+    "title": "Alles om uw interieur te <em>transformeren</em>",
+    "lead": "Eén aanspreekpunt coördineert de vaklui, de materialen en de planning.",
+    "learn": "Bekijk de details",
+    "items": [
+      {
+        "id": "bathroom",
+        "icon": "bath",
+        "title": "Badkamers",
+        "summary": "Inloopdouche, maatmeubilair, grootformaat tegels: waterruimtes gemaakt om lang mee te gaan.",
+        "bullets": [
+          "Inloopdouche en inbouwkranen",
+          "Grootformaat tegels en wandtegels",
+          "Badkamermeubel op maat",
+          "Ventilatie, vloerverwarming en verlichting"
+        ]
+      },
+      {
+        "id": "kitchen",
+        "icon": "kitchen",
+        "title": "Keukens",
+        "summary": "Werkbladen in natuursteen, kookeilanden, onzichtbare opbergruimte: een keuken die mooi én praktisch is.",
+        "bullets": [
+          "3D-ontwerp en materiaalkeuze",
+          "Werkblad in natuursteen, kwarts of hout",
+          "Ingebouwde toestellen",
+          "Elektriciteit, sanitair en dampkap inbegrepen"
+        ]
+      },
+      {
+        "id": "finishing",
+        "icon": "paint",
+        "title": "Schilderwerk & vloeren",
+        "summary": "Parket, gepolijst beton, decoratieve pleisters: de afwerking die alles verandert.",
+        "bullets": [
+          "Massief of meerlagig parket",
+          "Gepolijst beton en gietvloeren",
+          "Kalkpleister en schilderwerk",
+          "Plinten en schrijnwerk op maat"
+        ]
+      },
+      {
+        "id": "extension",
+        "icon": "house",
+        "title": "Isolatie & uitbreiding",
+        "summary": "Meer ruimte, minder energieverlies: uitbreiding, verhoging en isolatie van dak of gevel.",
+        "bullets": [
+          "Uitbreiding en verhoging",
+          "Dak- en gevelisolatie",
+          "Ramen en glaspartijen",
+          "Begeleiding bij stedenbouwkundige stappen"
+        ]
+      },
+      {
+        "id": "technical",
+        "icon": "bolt",
+        "title": "Elektriciteit & sanitair",
+        "summary": "Keuring, borden, verwarming en domotica: het onzichtbare dat de kwaliteit bepaalt.",
+        "bullets": [
+          "Elektrische conformiteit",
+          "Nieuwe kringen en domotica",
+          "Sanitair en verwarming",
+          "Ventilatie en warmtepomp"
+        ]
+      },
+      {
+        "id": "full",
+        "icon": "key",
+        "title": "Totaalrenovatie",
+        "summary": "Van ruwbouw tot afwerking, een project sleutel-op-de-deur onder leiding van één projectleider.",
+        "bullets": [
+          "Studie, plannen en gedetailleerde offerte",
+          "Coördinatie van alle bouwvakkers",
+          "Wekelijkse opvolging en werffoto's",
+          "Oplevering en sleuteloverdracht"
+        ]
+      }
+    ],
+    "pageLead": "Zes vakgebieden, één team. Elke werf wordt opgevolgd door een projectleider die uw aanspreekpunt blijft van het eerste gesprek tot de oplevering.",
+    "areasTitle": "Wij werken in Antwerpen en de rand errond",
+    "areasText": "Werkgebied (voorbeeld):",
+    "included": "Inbegrepen"
+  },
+  "projectsSection": {
+    "eyebrow": "Realisaties",
+    "title": "Projecten die <em>lijken</em> op wie er woont",
+    "lead": "Enkele voorbeelden van recente werven. Klik om te vergroten, sleep om voor en na te vergelijken.",
+    "slider": "Voor / na",
+    "filters": {
+      "all": "Alles",
+      "kitchen": "Keukens",
+      "bathroom": "Badkamers",
+      "living": "Leefruimtes",
+      "full": "Totaalrenovaties"
+    },
+    "fictiveNote": "Alle getoonde realisaties zijn fictief en dienen enkel ter demonstratie.",
+    "pageLead": "Keukens, badkamers, leefruimtes en totaalrenovaties. Filter, vergroot en vergelijk voor en na.",
+    "items": {
+      "berchem-keuken": {
+        "title": "Keuken in eik en natuursteen",
+        "place": "Berchem",
+        "summary": "Centraal kookeiland, werkblad in natuursteen, ingebouwde kasten tot aan het plafond."
+      },
+      "borgerhout-bad": {
+        "title": "Minerale badkamer",
+        "place": "Borgerhout",
+        "summary": "Inloopdouche, grootformaat tegels en badkamermeubel op maat."
+      },
+      "zurenborg-woning": {
+        "title": "Herenhuis, totaalrenovatie",
+        "place": "Zurenborg",
+        "summary": "De oorspronkelijke lijstwerken bewaard, de leidingen en volumes volledig herdacht."
+      },
+      "deurne-living": {
+        "title": "Lichte leefruimte met boekenkast op maat",
+        "place": "Deurne",
+        "summary": "Kalkpleister, licht parket en geïntegreerd schrijnwerk."
+      },
+      "wilrijk-bad": {
+        "title": "Donkere, elegante badkamer",
+        "place": "Wilrijk",
+        "summary": "Leisteen, geborsteld messing en indirecte verlichting."
+      },
+      "mortsel-keuken": {
+        "title": "Keuken in saliegroen en messing",
+        "place": "Mortsel",
+        "summary": "Matte saliegroene fronten, messing grepen, spatwand in zellige."
+      },
+      "hoboken-loft": {
+        "title": "Loft: van atelier tot woning",
+        "place": "Hoboken",
+        "summary": "Stalen glaswand op maat, gepolijst beton en een mezzanine in staal."
+      },
+      "edegem-living": {
+        "title": "Salon en gerenoveerde haard",
+        "place": "Edegem",
+        "summary": "Parket in visgraat, minerale verf en railverlichting."
+      }
+    },
+    "compareTitle": "Voor en na, <em>met één beweging</em>",
+    "compareLead": "Sleep de schuifregelaar om te vergelijken."
+  },
+  "process": {
+    "eyebrow": "Hoe het verloopt",
+    "title": "Een <em>zorgeloze</em> werf, in vier stappen",
+    "steps": [
+      {
+        "t": "Plaatsbezoek en gesprek",
+        "d": "We komen bij u langs, meten op en luisteren naar uw wensen en beperkingen. Gratis en vrijblijvend."
+      },
+      {
+        "t": "Plan en gedetailleerde offerte",
+        "d": "U ontvangt een plan, een materiaalselectie en een offerte per onderdeel, duidelijk en vergelijkbaar."
+      },
+      {
+        "t": "Opgevolgde werf",
+        "d": "Een projectleider coördineert de vaklui. Elke week een overleg en foto's van de vordering."
+      },
+      {
+        "t": "Oplevering en sleuteloverdracht",
+        "d": "We controleren elk detail samen met u, verhelpen opmerkingen en bezorgen u een volledig dossier."
+      }
+    ]
+  },
+  "estimatorBand": {
+    "eyebrow": "Budgetraming",
+    "title": "Welk budget voor uw project? Antwoord in <em>1 minuut</em>.",
+    "text": "Kies uw project, de oppervlakte en het afwerkingsniveau: meteen verschijnt een indicatieve vork.",
+    "cta": "Raam mijn budget"
+  },
+  "testimonials": {
+    "eyebrow": "Klantenreviews",
+    "title": "Wat <em>onze klanten</em> zeggen",
+    "fictiveNote": "Fictieve getuigenissen, geschreven voor de demonstratie.",
+    "items": [
+      {
+        "name": "Sofie V.",
+        "place": "Borgerhout",
+        "project": "Badkamer",
+        "text": "De planning werd letterlijk gevolgd en de projectleider was altijd bereikbaar. Onze badkamer is precies zoals we ons die hadden voorgesteld."
+      },
+      {
+        "name": "Karim en Lotte",
+        "place": "Berchem",
+        "project": "Keuken",
+        "text": "De offerte was duidelijk, zonder onaangename verrassingen. De vaklui lieten het huis elke avond netjes achter: dat hadden we niet verwacht."
+      },
+      {
+        "name": "Jean-Marc D.",
+        "place": "Deurne",
+        "project": "Totaalrenovatie",
+        "text": "Zes maanden werken zonder stress. Dankzij de wekelijkse foto's konden we alles van op afstand volgen, zelfs op reis."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Veelgestelde vragen",
+    "title": "Misschien vraagt u zich af…",
+    "items": [
+      {
+        "q": "Zijn het plaatsbezoek en de offerte echt gratis?",
+        "a": "Ja. We komen langs, meten op en bezorgen u een gedetailleerde offerte, zonder enige verplichting."
+      },
+      {
+        "q": "Binnen welke termijn ontvang ik mijn offerte?",
+        "a": "Reken doorgaans op 5 tot 10 werkdagen na het plaatsbezoek, afhankelijk van de grootte van het project."
+      },
+      {
+        "q": "Hoelang duurt een badkamerrenovatie?",
+        "a": "Gemiddeld 3 tot 5 weken, van de afbraak tot de afwerking. De exacte planning staat in uw offerte."
+      },
+      {
+        "q": "Bestaat er een verlaagd btw-tarief voor renovatie?",
+        "a": "In België kan een verlaagd tarief van 6 % van toepassing zijn op de renovatie van woningen ouder dan 10 jaar, onder voorwaarden. We controleren uw situatie bij het opmaken van de offerte."
+      },
+      {
+        "q": "Kunnen we tijdens de werken in huis blijven?",
+        "a": "Vaak wel, bij werven per zone. We plannen de stappen zodat uw comfort zoveel mogelijk behouden blijft, en we zeggen u eerlijk wanneer dat niet haalbaar is."
+      },
+      {
+        "q": "Regelen jullie de administratieve stappen?",
+        "a": "We begeleiden u bij de stedenbouwkundige stappen wanneer uw project die vereist, en we wijzen u op de beschikbare premies."
+      }
+    ],
+    "demoNote": "Antwoorden als voorbeeld gegeven voor de demonstratie."
+  },
+  "ctaBand": {
+    "title": "Laten we praten over uw <em>project</em>.",
+    "text": "Een eerste gesprek volstaat om te weten of we bij elkaar passen.",
+    "primary": "Vraag een gratis offerte aan",
+    "secondary": "Bellen"
+  },
+  "estimator": {
+    "eyebrow": "Budgetraming",
+    "title": "Raam het budget voor uw <em>werken</em>",
+    "lead": "Vier keuzes, een indicatieve vork. De bedragen zijn fictief en vormen geen offerte.",
+    "stepType": "1. Wat is uw project?",
+    "stepArea": "2. Welke oppervlakte?",
+    "stepFinish": "3. Welk afwerkingsniveau?",
+    "stepOptions": "4. Nog iets extra?",
+    "areaUnit": "m²",
+    "types": {
+      "bathroom": "Badkamer",
+      "kitchen": "Keuken",
+      "finishing": "Schilderwerk en vloeren",
+      "extension": "Isolatie en uitbreiding",
+      "technical": "Elektriciteit en sanitair",
+      "full": "Totaalrenovatie"
+    },
+    "finishes": {
+      "essential": {
+        "t": "Essentieel",
+        "d": "Sobere materialen, goede prijs-kwaliteit"
+      },
+      "comfort": {
+        "t": "Comfort",
+        "d": "Kwaliteitsmaterialen, verzorgde afwerking"
+      },
+      "premium": {
+        "t": "Premium",
+        "d": "Natuursteen, massief hout, maatwerk"
+      }
+    },
+    "options": {
+      "demolition": "Afbraak en afvoer",
+      "electrical": "Elektrische keuring en vernieuwing",
+      "plumbing": "Vernieuwing van het sanitair",
+      "design": "3D-plannen en interieurarchitect"
+    },
+    "resultTitle": "Uw indicatieve raming",
+    "resultFrom": "tussen",
+    "resultTo": "en",
+    "summary": "Samenvatting",
+    "disclaimer": "Indicatieve en fictieve raming, exclusief meubilair, toestellen en btw volgens uw situatie. Ze vervangt geen offerte na plaatsbezoek.",
+    "cta": "Ontvang een nauwkeurige offerte",
+    "ctaHint": "Uw raming wordt overgenomen in de offerteaanvraag.",
+    "reset": "Opnieuw beginnen"
+  },
+  "quote": {
+    "eyebrow": "Gratis offerte",
+    "title": "Beschrijf ons uw <em>project</em>",
+    "lead": "Drie stappen, twee minuten. We nemen binnen 48 u contact met u op (demonstratie: er wordt niets echt verzonden).",
+    "demoWarn": "Demonstratie: vul geen echte persoonsgegevens in. Er wordt niets verzonden of bewaard.",
+    "steps": [
+      "Project",
+      "Details",
+      "Contactgegevens"
+    ],
+    "stepOf": "Stap {n} van {total}",
+    "fields": {
+      "type": "Type project",
+      "typePh": "Maak een keuze…",
+      "property": "Type woning",
+      "properties": {
+        "apartment": "Appartement",
+        "house": "Huis",
+        "other": "Ander"
+      },
+      "age": "Ouderdom van de woning",
+      "ages": {
+        "new": "Minder dan 10 jaar",
+        "old": "Meer dan 10 jaar",
+        "unknown": "Ik weet het niet"
+      },
+      "postal": "Postcode",
+      "postalHelp": "4 cijfers, bijvoorbeeld 2000",
+      "timing": "Wanneer wilt u starten?",
+      "timings": {
+        "asap": "Zo snel mogelijk",
+        "q1": "Binnen 1 tot 3 maanden",
+        "q2": "Binnen 3 tot 6 maanden",
+        "flex": "Ik ben flexibel"
+      },
+      "budget": "Beoogd budget",
+      "budgets": {
+        "lt10": "Minder dan € 10.000",
+        "10to25": "€ 10.000 tot € 25.000",
+        "25to60": "€ 25.000 tot € 60.000",
+        "gt60": "Meer dan € 60.000",
+        "unknown": "Nog niet bekend"
+      },
+      "description": "Beschrijf uw project",
+      "descriptionPh": "Betrokken ruimtes, wensen, beperkingen…",
+      "name": "Naam en voornaam",
+      "email": "E-mailadres",
+      "phone": "Telefoon (facultatief)",
+      "phoneHelp": "Belgisch formaat, bijvoorbeeld 0470 00 00 00",
+      "consent": "Ik begrijp dat dit een demonstratie is: er worden geen gegevens verzonden."
+    },
+    "errors": {
+      "required": "Dit veld is verplicht.",
+      "postal": "Vul een Belgische postcode van 4 cijfers in.",
+      "email": "Vul een geldig e-mailadres in.",
+      "phone": "Vul een geldig Belgisch nummer in of laat leeg.",
+      "short": "Nog een paar woorden meer, alstublieft (minstens 10 tekens).",
+      "consent": "Vink het vakje aan om verder te gaan."
+    },
+    "recapTitle": "Samenvatting van uw aanvraag",
+    "submit": "Mijn aanvraag verzenden",
+    "doneTitle": "Bedankt, uw aanvraag is klaar (simulatie)",
+    "doneText": "Op een echte website zouden we u binnen 48 u antwoorden. Hier is niets verzonden en zijn geen gegevens bewaard.",
+    "reference": "Demonstratiereferentie",
+    "again": "Een nieuwe aanvraag doen",
+    "fromEstimate": "Overgenomen raming: {range}",
+    "labels": {
+      "type": "Project",
+      "property": "Woning",
+      "age": "Woning",
+      "postal": "Postcode",
+      "timing": "Start",
+      "budget": "Budget",
+      "description": "Beschrijving",
+      "name": "Naam",
+      "email": "E-mail",
+      "phone": "Telefoon"
+    }
+  },
+  "about": {
+    "eyebrow": "Over ons",
+    "title": "Een team dat <em>goed werk</em> waardeert",
+    "story": [
+      "Atelier Marbrun is een fictief bedrijf, bedacht voor deze demonstratie. Zo zou een echt renovatiebedrijf zich op zijn website kunnen voorstellen: zijn verhaal, zijn waarden, zijn manier van werken.",
+      "Opgericht in Antwerpen door gepassioneerde vaklui, brengt het bedrijf schrijnwerkers, tegelzetters, elektriciens en loodgieters samen rond één principe: een nette werf, een gerespecteerd budget en een resultaat waar u fier op bent."
+    ],
+    "foundedLabel": "Opgericht in",
+    "values": [
+      {
+        "t": "Nauwkeurigheid",
+        "d": "Twee keer gecontroleerde metingen, afwerking die we samen met u nakijken vóór de oplevering."
+      },
+      {
+        "t": "Transparantie",
+        "d": "Een offerte per onderdeel, wekelijkse overlegmomenten, geen onaangename verrassingen op de factuur."
+      },
+      {
+        "t": "Respect voor uw woning",
+        "d": "Bescherming van de vloeren, een nette werf elke avond, afgesproken uren worden gerespecteerd."
+      }
+    ],
+    "teamTitle": "Het team",
+    "team": [
+      {
+        "n": "Jan Peeters",
+        "r": "Zaakvoerder en projectleider",
+        "i": "JP"
+      },
+      {
+        "n": "Mehdi Bakker",
+        "r": "Werfleider",
+        "i": "MB"
+      },
+      {
+        "n": "Elise Claes",
+        "r": "Interieurarchitect",
+        "i": "EC"
+      }
+    ],
+    "teamNote": "Fictief team, verzonnen namen ter demonstratie."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Wij staan <em>voor u klaar</em>",
+    "lead": "Een vraag, een project, een plaatsbezoek te plannen: schrijf ons of bel ons.",
+    "details": "Contactgegevens",
+    "phone": "Telefoon",
+    "email": "E-mail",
+    "address": "Adres",
+    "hours": "Openingsuren",
+    "hoursLines": [
+      "Maandag tot vrijdag: 8 u – 17 u",
+      "Zaterdag: op afspraak",
+      "Zondag: gesloten"
+    ],
+    "areas": "Werkgebied",
+    "formTitle": "Schrijf ons",
+    "name": "Naam",
+    "email2": "E-mailadres",
+    "message": "Uw bericht",
+    "send": "Bericht verzenden",
+    "demoWarn": "Demonstratie: vul geen echte persoonsgegevens in. Er wordt niets verzonden.",
+    "doneTitle": "Gesimuleerd bericht, bedankt!",
+    "doneText": "Op een echte website zou uw bericht naar het bedrijf worden verzonden. Hier heeft niets uw browser verlaten.",
+    "errors": {
+      "required": "Dit veld is verplicht.",
+      "email": "Vul een geldig e-mailadres in.",
+      "short": "Nog een paar woorden meer, alstublieft."
+    }
+  },
+  "legal": {
+    "title": "Juridische informatie",
+    "note": "Indicatieve tekst voor de demonstratie, opgesteld voor de Belgische context. Het is geen juridisch advies: elk bedrijf moet de tekst laten valideren en aanvullen met zijn eigen gegevens.",
+    "sections": [
+      {
+        "t": "Uitgever van de website",
+        "p": [
+          "{legalName}, fictieve vennootschap.",
+          "Zetel: {address}.",
+          "Ondernemingsnummer (KBO): {vat} (fictief).",
+          "Contact: {email}, {phone}."
+        ]
+      },
+      {
+        "t": "Aard van deze website",
+        "p": [
+          "Deze website is een demonstratie, gemaakt door {agency}. Het bedrijf, de contactgegevens, de realisaties, de reviews, de cijfers, de waarborgen en de tarieven zijn fictief. Er wordt geen enkel certificaat, waarborg of beroepskwalificatie beweerd."
+        ]
+      },
+      {
+        "t": "Hosting",
+        "p": [
+          "Demonstratie gehost op GitHub Pages (GitHub, Inc.). Voor een klantenwebsite moeten hier de host en zijn gegevens worden vermeld."
+        ]
+      },
+      {
+        "t": "Intellectuele eigendom",
+        "p": [
+          "De teksten, de lay-out en de code van deze demonstratie zijn eigendom van {agency}. De lettertypen Fraunces en Inter worden verspreid onder de SIL Open Font License 1.1."
+        ]
+      },
+      {
+        "t": "Persoonsgegevens",
+        "p": [
+          "Deze demonstratie verzamelt, bewaart en verzendt geen enkel persoonsgegeven: de formulieren werken enkel in uw browser en verzenden niets.",
+          "Voor een echte website moet deze rubriek de verwerkingsverantwoordelijke, de doeleinden, de bewaartermijn, uw rechten (inzage, verbetering, wissing) en de mogelijkheid om een klacht in te dienen bij de Gegevensbeschermingsautoriteit (gegevensbeschermingsautoriteit.be) vermelden, overeenkomstig de AVG."
+        ]
+      },
+      {
+        "t": "Cookies",
+        "p": [
+          "Deze website gebruikt geen cookies of trackers. Wenst een klant bezoekersstatistieken, dan moet een aangepaste toestemmingsbanner worden toegevoegd."
+        ]
+      },
+      {
+        "t": "Aansprakelijkheid en toepasselijk recht",
+        "p": [
+          "De informatie op deze website wordt ter illustratie gegeven. Voor een echte website moeten de toepasselijke voorwaarden en de bevoegde rechtbank worden vermeld, met inachtneming van het Belgisch recht (inclusief de informatieverplichtingen van het Wetboek van economisch recht)."
+        ]
+      }
+    ]
+  },
+  "custom": {
+    "eyebrow": "Uw website",
+    "title": "Deze demonstratie, <em>in het beeld van uw bedrijf</em>",
+    "lead": "Atelier Marbrun bestaat niet. Uw bedrijf wel: wij geven het een even verzorgde, tweetalige website die klaar is om uw toekomstige klanten te overtuigen.",
+    "ctaTitle": "Ik wil een gelijkaardige website",
+    "whatTitle": "Wat we aanpassen",
+    "whatLead": "Alles wordt aangestuurd via één configuratiebestand: wijzigingen zijn snel en veilig.",
+    "what": [
+      {
+        "icon": "logo",
+        "t": "Logo en identiteit",
+        "d": "Uw logo, uw naam, uw lettertypen en uw toon."
+      },
+      {
+        "icon": "palette",
+        "t": "Kleuren",
+        "d": "Een palet in uw kleuren, met leesbare contrasten op smartphone."
+      },
+      {
+        "icon": "photo",
+        "t": "Foto's",
+        "d": "Uw echte realisaties, geoptimaliseerd om snel te laden op mobiel."
+      },
+      {
+        "icon": "tools",
+        "t": "Diensten en realisaties",
+        "d": "Uw vakgebieden, uw projecten, uw klantenreviews en uw FAQ."
+      },
+      {
+        "icon": "globe",
+        "t": "Talen",
+        "d": "Nederlands, Frans, Engels… met een taalkiezer."
+      },
+      {
+        "icon": "pin",
+        "t": "Contactgegevens en werkgebied",
+        "d": "Adres, openingsuren, werkgebied, aangepaste juridische informatie."
+      },
+      {
+        "icon": "calc",
+        "t": "Raming",
+        "d": "Uw echte tarieven of vorken, of zonder raming."
+      },
+      {
+        "icon": "form",
+        "t": "Formulieren",
+        "d": "Gekoppeld aan uw e-mail of aan een tool voor contactbeheer."
+      }
+    ],
+    "tableTitle": "In demonstratie en op een echte website",
+    "tableLead": "Laten we duidelijk zijn over wat hier gesimuleerd is en wat professionele hosting of een server vraagt om echt te werken.",
+    "tableHead": [
+      "Functie",
+      "In deze demonstratie",
+      "Op een echte website"
+    ],
+    "table": [
+      {
+        "f": "Pagina's, talen, design, foto's",
+        "d": "Werkt echt (statische website).",
+        "p": "Identiek, met uw inhoud.",
+        "ok": true
+      },
+      {
+        "f": "Budgetraming",
+        "d": "Rekent echt, met fictieve tarieven.",
+        "p": "Identiek, met uw tarieven.",
+        "ok": true
+      },
+      {
+        "f": "Offerteaanvraag en contactformulier",
+        "d": "Gesimuleerd: niets wordt verzonden of bewaard.",
+        "p": "Vereist een verzendservice (e-mail) of een server; er bestaat een beperkte gratis oplossing voor kleine volumes, professionele diensten zijn betalend.",
+        "ok": false
+      },
+      {
+        "f": "Foto's en reviews",
+        "d": "In te vullen kaders, fictieve reviews.",
+        "p": "Uw foto's en uw echte klantenreviews (met toestemming).",
+        "ok": true
+      },
+      {
+        "f": "Websiteadres",
+        "d": "Gratis adres op github.io.",
+        "p": "Eigen domeinnaam (jaarlijks abonnement, betalend).",
+        "ok": false
+      },
+      {
+        "f": "Bezoekersstatistieken",
+        "d": "Geen, geen cookies.",
+        "p": "Optioneel, met toestemmingsbanner indien nodig.",
+        "ok": true
+      },
+      {
+        "f": "Afspraken boeken, betaling, klantenzone",
+        "d": "Niet inbegrepen in deze demonstratie.",
+        "p": "Vereist een dienst of een eigen server (andere demonstratie in de portfolio).",
+        "ok": false
+      }
+    ],
+    "stepsTitle": "Zo werken we samen",
+    "steps": [
+      {
+        "t": "We praten over uw activiteit",
+        "d": "Uw diensten, uw klanten, wat u onderscheidt."
+      },
+      {
+        "t": "We passen de basis aan",
+        "d": "Uw identiteit, uw teksten, uw foto's, uw talen."
+      },
+      {
+        "t": "U keurt goed, wij zetten online",
+        "d": "U leest na, wij passen aan, daarna publiceren we."
+      }
+    ],
+    "contactTitle": "Laten we praten over uw website",
+    "contactLead": "Kies het kanaal dat u het best past.",
+    "contactNone": "De contactgegevens van het bureau worden binnenkort hier getoond.",
+    "channels": {
+      "email": "Een e-mail sturen",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "phone": "Telefoon",
+      "url": "Het contactformulier openen"
+    }
+  },
+  "footer": {
+    "about": "Interieurrenovatie in Antwerpen en omgeving. Fictief demonstratiebedrijf.",
+    "explore": "Ontdekken",
+    "contactTitle": "Contact",
+    "legal": "Juridische informatie",
+    "rights": "Alle rechten voorbehouden.",
+    "demoLine": "Demonstratiewebsite: het bedrijf, de contactgegevens, de realisaties, de reviews en de cijfers zijn fictief."
+  },
+  "notFound": {
+    "title": "Pagina niet gevonden",
+    "text": "De gevraagde pagina bestaat niet of is verplaatst.",
+    "home": "Terug naar home"
+  }
+}

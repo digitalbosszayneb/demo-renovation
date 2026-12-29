@@ -1,0 +1,100 @@
+{
+  "_aide": "FICHIER DE CONFIGURATION CENTRAL. Pour un nouveau client : modifiez ce fichier, les textes dans content/fr.json et content/nl.json, déposez les photos dans src/photos/, puis lancez « npm run build ». Voir documentation/PERSONNALISATION.md.",
+
+  "demo": {
+    "enabled": true,
+    "_aide": "true = bandeau « site de démonstration », pastilles « Fictif », robots bloqués (noindex). Mettre false pour un vrai site client."
+  },
+
+  "site": {
+    "url": "https://digitalbosszayneb.github.io/demo-renovation",
+    "languages": ["fr", "nl"],
+    "defaultLanguage": "fr"
+  },
+
+  "company": {
+    "name": "Atelier Marbrun",
+    "legalName": "Atelier Marbrun BV (fictif)",
+    "phone": "+32 3 000 00 00",
+    "phoneHref": "+3230000000",
+    "email": "info@atelier-marbrun.example",
+    "street": "Voorbeeldstraat 12",
+    "postalCode": "2000",
+    "city": "Antwerpen",
+    "country": "BE",
+    "vat": "BE 0000.000.000",
+    "foundedYear": 2010,
+    "serviceAreas": ["Antwerpen", "Borgerhout", "Berchem", "Deurne", "Wilrijk", "Mortsel", "Edegem", "Hoboken", "Schoten", "Brasschaat"]
+  },
+
+  "agency": {
+    "name": "Zayneb Digital Studio",
+    "_aide": "Coordonnées de VOTRE agence, utilisées par le bouton « Je souhaite un site similaire ». Si « url » est rempli (mailto:…, https://wa.me/…, lien de formulaire…), le bouton y mène directement. Sinon il mène au bloc contact de la page « Votre site », qui affiche les canaux renseignés ci-dessous.",
+    "url": "",
+    "email": "",
+    "whatsapp": "",
+    "instagram": "",
+    "phone": ""
+  },
+
+  "theme": {
+    "_aide": "Couleurs de la marque. « copperInk » et « sageInk » sont les versions plus foncées utilisées pour le texte et les boutons (contraste lisible).",
+    "ivory": "#F7F4EF",
+    "ivoryDeep": "#EFE9E0",
+    "ink": "#15181E",
+    "inkSoft": "#1F242C",
+    "copper": "#B5623A",
+    "copperInk": "#9C4F2B",
+    "copperLight": "#D9916A",
+    "sage": "#5E7A6B",
+    "sageInk": "#4A6355",
+    "muted": "#5B5F66",
+    "line": "#E2DAD0"
+  },
+
+  "photos": {
+    "_aide": "Chaque emplacement photo : fichier attendu dans src/photos/ (jpg, png ou webp), format conseillé, et teinte du cadre de remplacement tant que la photo n'est pas fournie. Teintes : oak, marble, plaster, slate, sage, copper.",
+    "hero": { "file": "hero.jpg", "tone": "oak", "ratio": "4 / 5" },
+    "about": { "file": "about.jpg", "tone": "plaster", "ratio": "4 / 3" },
+    "cta": { "file": "cta.jpg", "tone": "slate", "ratio": "16 / 9" },
+    "service-bathroom": { "file": "services/bathroom.jpg", "tone": "marble", "ratio": "4 / 3" },
+    "service-kitchen": { "file": "services/kitchen.jpg", "tone": "oak", "ratio": "4 / 3" },
+    "service-finishing": { "file": "services/finishing.jpg", "tone": "plaster", "ratio": "4 / 3" },
+    "service-extension": { "file": "services/extension.jpg", "tone": "sage", "ratio": "4 / 3" },
+    "service-technical": { "file": "services/technical.jpg", "tone": "slate", "ratio": "4 / 3" },
+    "service-full": { "file": "services/full.jpg", "tone": "copper", "ratio": "4 / 3" }
+  },
+
+  "projects": [
+    { "id": "berchem-keuken", "category": "kitchen", "tone": "oak", "ratio": "4 / 5", "file": "projects/berchem-kitchen.jpg", "before": "projects/berchem-kitchen-before.jpg", "after": "projects/berchem-kitchen-after.jpg", "featured": true },
+    { "id": "borgerhout-bad", "category": "bathroom", "tone": "marble", "ratio": "1 / 1", "file": "projects/borgerhout-bathroom.jpg", "before": "projects/borgerhout-bathroom-before.jpg", "after": "projects/borgerhout-bathroom-after.jpg", "featured": true },
+    { "id": "zurenborg-woning", "category": "full", "tone": "copper", "ratio": "4 / 3", "file": "projects/zurenborg-full.jpg", "before": "projects/zurenborg-full-before.jpg", "after": "projects/zurenborg-full-after.jpg", "featured": true },
+    { "id": "deurne-living", "category": "living", "tone": "plaster", "ratio": "4 / 3", "file": "projects/deurne-living.jpg", "featured": false },
+    { "id": "wilrijk-bad", "category": "bathroom", "tone": "slate", "ratio": "4 / 5", "file": "projects/wilrijk-bathroom.jpg", "featured": false },
+    { "id": "mortsel-keuken", "category": "kitchen", "tone": "sage", "ratio": "1 / 1", "file": "projects/mortsel-kitchen.jpg", "featured": false },
+    { "id": "hoboken-loft", "category": "full", "tone": "slate", "ratio": "4 / 3", "file": "projects/hoboken-loft.jpg", "featured": false },
+    { "id": "edegem-living", "category": "living", "tone": "oak", "ratio": "4 / 5", "file": "projects/edegem-living.jpg", "featured": false }
+  ],
+
+  "estimator": {
+    "_aide": "Paramètres de l'estimateur (montants FICTIFS en euros, à remplacer par les vrais tarifs du client). Total = (base + prix au m² × surface) × coefficient de finition, puis options. La fourchette affichée = total −10 % / +15 %.",
+    "rangeLow": 0.9,
+    "rangeHigh": 1.15,
+    "roundTo": 250,
+    "finishes": { "essential": 1.0, "comfort": 1.3, "premium": 1.75 },
+    "types": {
+      "bathroom": { "base": 3000, "perM2": 1100, "min": 3, "max": 20, "default": 6 },
+      "kitchen": { "base": 4500, "perM2": 700, "min": 6, "max": 40, "default": 12 },
+      "finishing": { "base": 800, "perM2": 85, "min": 15, "max": 300, "default": 60 },
+      "extension": { "base": 8000, "perM2": 2200, "min": 10, "max": 80, "default": 20 },
+      "technical": { "base": 1500, "perM2": 120, "min": 20, "max": 300, "default": 90 },
+      "full": { "base": 6000, "perM2": 1100, "min": 40, "max": 400, "default": 100 }
+    },
+    "options": {
+      "demolition": { "perM2": 40 },
+      "electrical": { "perM2": 55 },
+      "plumbing": { "fixed": 1400 },
+      "design": { "perM2": 35 }
+    }
+  }
+}

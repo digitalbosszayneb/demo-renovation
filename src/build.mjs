@@ -146,9 +146,35 @@ if (!cfg.demo.enabled) write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8
 
 const missing = [...wanted].filter((f) => !photos.has(f));
 { // Liste lisible des photos attendues (mise à jour à chaque build)
+  const where = {
+    hero: "Accueil – grande photo du héros (à droite du titre ; en haut de page sur téléphone)",
+    'hero-detail': "Accueil – petite photo carrée superposée à la grande, dans le héros",
+    about: "Page « À propos » – à côté du texte de l'histoire",
+    cta: "Bandeau sombre « Parlons de votre projet » en bas de l'accueil, des Services, des Réalisations et de À propos",
+  };
+  for (const k of ['bathroom', 'kitchen', 'finishing', 'extension', 'technical', 'full']) where['service-' + k] = 'Accueil « Nos métiers » + page Services';
+  const size = (ratio) => { const [a, b] = ratio.split('/').map(Number), r = a / b, w = r > 1.6 ? 2400 : r > 1 ? 2000 : 1600; return `${w} × ${Math.round(w / r)} px`; };
   const rows = [];
-  for (const [k, v] of Object.entries(cfg.photos)) if (!k.startsWith('_')) rows.push([v.file, `Page : ${k}`, v.ratio]);
-  for (const p of cfg.projects) { rows.push([p.file, `Réalisation « ${p.id} » (vignette)`, p.ratio]); if (p.before) rows.push([p.before, `Réalisation « ${p.id} » – AVANT`, '4 / 3']); if (p.after) rows.push([p.after, `Réalisation « ${p.id} » – APRÈS`, '4 / 3']); }
-  writeFileSync(join(ROOT, 'src/photos/LISTE-DES-PHOTOS.md'), `# Photos attendues (fichier généré par « npm run build », ne pas modifier)\n\nDéposez vos photos dans ce dossier avec EXACTEMENT ces noms (sous-dossiers compris), puis relancez « npm run build ». Une photo absente est remplacée par un cadre de couleur « Photo à venir ».\n\nConseils : JPG ou WebP, 2000 px de large maximum, moins de 3 Mo par photo, photos réelles dont vous détenez les droits (ou libres de droits pour usage commercial). Ne publiez jamais de photo de personnes sans leur accord écrit.\n\n| Fichier | Emplacement | Format conseillé | État |\n|---|---|---|---|\n${rows.map(([f, w, r]) => `| \`${f}\` | ${w} | ${r.replace(' / ', ':')} | ${photos.has(f) ? '✅ fournie' : '⬜ à fournir'} |`).join('\n')}\n`);
+  for (const [k, v] of Object.entries(cfg.photos)) if (!k.startsWith('_')) rows.push([v.file, where[k] || `Page : ${k}`, v.ratio]);
+  for (const p of cfg.projects) {
+    rows.push([p.file, `Réalisation « ${p.id} » – vignette (accueil si mise en avant, page Réalisations, visionneuse)`, p.ratio]);
+    if (p.before) rows.push([p.before, `Réalisation « ${p.id} » – AVANT (curseur avant/après)`, '4 / 3']);
+    if (p.after) rows.push([p.after, `Réalisation « ${p.id} » – APRÈS (curseur avant/après)`, '4 / 3']);
+  }
+  const line = ([f, w, r]) => `| \`${f}\` | ${w} | ${r.replace(' / ', ':')} | ${size(r)} | ${photos.has(f) ? '✅ fournie' : '⬜ à fournir'} |`;
+  writeFileSync(join(ROOT, 'src/photos/LISTE-DES-PHOTOS.md'), [
+    '# Photos attendues (fichier généré par « npm run build », ne pas modifier)',
+    '',
+    'Déposez vos photos dans ce dossier avec EXACTEMENT ces noms (sous-dossiers compris), puis relancez « npm run build ». Une photo absente est remplacée par un cadre de couleur « Photo à venir ».',
+    '',
+    'Le sujet, le cadrage et la direction artistique de chaque photo sont détaillés dans `BRIEF-PHOTOS.md` (même dossier).',
+    '',
+    'Conseils : JPG ou WebP, moins de 3 Mo par photo, aucun texte ni logo incrusté, photos dont vous détenez les droits (ou libres de droits pour usage commercial). Ne publiez jamais de photo de personnes sans leur accord écrit.',
+    '',
+    '| Fichier | Emplacement sur le site | Format | Taille conseillée | État |',
+    '|---|---|---|---|---|',
+    ...rows.map(line),
+    '',
+  ].join('\n'));
 }
 console.log(`✔ Site généré dans docs/ : ${urls.length} pages (${langs.join(', ')}), ${photos.size} photo(s) fournie(s), ${missing.length} emplacement(s) photo encore vides${sharp ? ' · optimisation des photos active' : ' · photos copiées sans optimisation (installez « sharp » pour les optimiser : npm install)'}.`);

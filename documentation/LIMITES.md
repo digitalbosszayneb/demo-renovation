@@ -50,6 +50,6 @@ Tout ce qui demande de **recevoir, envoyer, enregistrer ou authentifier** quelqu
 | Photos absentes | Le rendu final dépend des photos : tester à nouveau après leur ajout (poids, recadrage, contraste des textes sur photo) |
 | Couleurs de marque ajustées | Le cuivre `#B5623A` et la sauge `#5E7A6B` validés **ne respectent pas le contraste minimum pour du texte** (4,0 : 1 et 4,3 : 1 contre 4,5 : 1 exigé). Ils sont conservés pour la décoration ; le texte et les boutons utilisent des variantes plus foncées (`copperInk #9C4F2B`, `sageInk #4A6355`) |
 | Estimateur à valider | La formule est volontairement simple (base + prix au m² × finition + options) ; elle ne remplace pas un métré |
-| Page d'accueil longue sur téléphone | Environ 14 écrans ; acceptable pour une vitrine, mais à raccourcir si le client le souhaite |
+| Page d'accueil longue sur téléphone | Environ 15 écrans ; acceptable pour une vitrine, mais à raccourcir si le client le souhaite |
 | Pas de gestion des cookies | Inutile ici (aucun cookie) ; à ajouter si un outil de mesure ou une vidéo externe est intégré |
 | Code non publié sous licence ouverte | « Tous droits réservés » par défaut (`LICENCES.md`) : à décider |

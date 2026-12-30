@@ -1,6 +1,6 @@
 # Rapport de tests – démonstration « rénovation »
 
-Généré automatiquement par `npm test` le 2026-12-29 18:07 UTC.
+Généré automatiquement par `npm test` le 2026-12-30 14:20 UTC.
 
 **Résultat : 26 contrôles réussis, 0 échec(s).**
 
@@ -115,29 +115,29 @@ Généré automatiquement par `npm test` le 2026-12-29 18:07 UTC.
 
 | Contrôle | Résultat | Détail |
 |---|---|---|
-| accueil FR : 165 Ko en 8 requêtes (sans photos) ; page la plus lourde : /fr/ 165 Ko | ✅ | budget : < 300 Ko et < 20 requêtes |
+| accueil FR : 119 Ko en 8 requêtes (sans photos) ; page la plus lourde : /nl/diensten/ 168 Ko | ✅ | budget : < 300 Ko et < 20 requêtes |
 
 ## Poids des pages (ordinateur, sans photos)
 
 | Page | Poids | Requêtes |
 |---|---|---|
-| `/` | 144 Ko | 12 |
+| `/` | 135 Ko | 12 |
 | `/404.html` | 25 Ko | 7 |
-| `/fr/` | 165 Ko | 8 |
-| `/fr/a-propos/` | 74 Ko | 8 |
-| `/fr/contact/` | 73 Ko | 8 |
-| `/fr/devis/` | 98 Ko | 8 |
-| `/fr/estimation/` | 76 Ko | 8 |
+| `/fr/` | 119 Ko | 8 |
+| `/fr/a-propos/` | 142 Ko | 8 |
+| `/fr/contact/` | 120 Ko | 8 |
+| `/fr/devis/` | 109 Ko | 8 |
+| `/fr/estimation/` | 97 Ko | 8 |
 | `/fr/mentions-legales/` | 26 Ko | 7 |
-| `/fr/realisations/` | 127 Ko | 8 |
-| `/fr/services/` | 122 Ko | 8 |
-| `/fr/votre-site/` | 111 Ko | 8 |
-| `/nl/` | 117 Ko | 8 |
+| `/fr/realisations/` | 113 Ko | 8 |
+| `/fr/services/` | 72 Ko | 8 |
+| `/fr/votre-site/` | 106 Ko | 8 |
+| `/nl/` | 82 Ko | 8 |
 | `/nl/contact/` | 58 Ko | 8 |
-| `/nl/diensten/` | 121 Ko | 8 |
+| `/nl/diensten/` | 168 Ko | 8 |
 | `/nl/juridische-info/` | 26 Ko | 7 |
-| `/nl/offerte/` | 123 Ko | 8 |
-| `/nl/over-ons/` | 106 Ko | 8 |
-| `/nl/raming/` | 98 Ko | 8 |
+| `/nl/offerte/` | 63 Ko | 8 |
+| `/nl/over-ons/` | 109 Ko | 8 |
+| `/nl/raming/` | 109 Ko | 8 |
 | `/nl/realisaties/` | 112 Ko | 8 |
-| `/nl/uw-website/` | 160 Ko | 8 |
+| `/nl/uw-website/` | 113 Ko | 8 |

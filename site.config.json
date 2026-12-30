@@ -55,6 +55,7 @@
   "photos": {
     "_aide": "Chaque emplacement photo : fichier attendu dans src/photos/ (jpg, png ou webp), format conseillé, et teinte du cadre de remplacement tant que la photo n'est pas fournie. Teintes : oak, marble, plaster, slate, sage, copper.",
     "hero": { "file": "hero.jpg", "tone": "oak", "ratio": "4 / 5" },
+    "hero-detail": { "file": "hero-detail.jpg", "tone": "marble", "ratio": "1 / 1" },
     "about": { "file": "about.jpg", "tone": "plaster", "ratio": "4 / 3" },
     "cta": { "file": "cta.jpg", "tone": "slate", "ratio": "16 / 9" },
     "service-bathroom": { "file": "services/bathroom.jpg", "tone": "marble", "ratio": "4 / 3" },

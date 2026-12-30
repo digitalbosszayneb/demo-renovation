@@ -119,11 +119,8 @@
         "l": "satisfaction clients"
       }
     ],
-    "card": {
-      "k": "Prochaine visite possible",
-      "v": "sous 5 jours ouvrables"
-    },
-    "photoAlt": "Intérieur rénové : cuisine en chêne et pierre naturelle"
+    "photoAlt": "Intérieur rénové : cuisine en chêne et pierre naturelle",
+    "photoAlt2": "Détail de finition : pierre naturelle et laiton"
   },
   "trust": [
     {

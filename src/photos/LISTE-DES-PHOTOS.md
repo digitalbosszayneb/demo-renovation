@@ -7,6 +7,7 @@ Conseils : JPG ou WebP, 2000 px de large maximum, moins de 3 Mo par photo, photo
 | Fichier | Emplacement | Format conseillé | État |
 |---|---|---|---|
 | `hero.jpg` | Page : hero | 4:5 | ⬜ à fournir |
+| `hero-detail.jpg` | Page : hero-detail | 1:1 | ⬜ à fournir |
 | `about.jpg` | Page : about | 4:3 | ⬜ à fournir |
 | `cta.jpg` | Page : cta | 16:9 | ⬜ à fournir |
 | `services/bathroom.jpg` | Page : service-bathroom | 4:3 | ⬜ à fournir |

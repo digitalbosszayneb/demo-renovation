@@ -158,15 +158,17 @@ export function home(c) {
     <dl class="stats">${h.stats.map((s) => `<div><dt>${s.n}</dt><dd>${s.l}</dd></div>`).join('')}</dl>
     <p class="stats__note">${c.chip()}</p>
   </div>
-  <div class="hero__media">${c.photo(cfg.photos.hero, { alt: h.photoAlt, eager: true, sizes: '(min-width: 960px) 520px, 90vw' })}
-    <div class="hero__card"><span class="hero__ic">${icon('calendar')}</span><div><small>${h.card.k}</small><b>${h.card.v}</b></div>${c.chip()}</div></div>
+  <div class="hero__media">
+    <div class="hero__main">${c.photo(cfg.photos.hero, { alt: h.photoAlt, eager: true, sizes: '(min-width: 960px) 560px, 92vw' })}</div>
+    <div class="hero__detail">${c.photo(cfg.photos['hero-detail'], { alt: h.photoAlt2, sizes: '(min-width: 960px) 240px, 40vw' })}</div>
+  </div>
 </div></section>
 
 <section class="trust"><div class="wrap"><ul class="trust__list">${t.trust.map((x) => `<li>${icon(x.icon)}<div><b>${x.t}</b><span>${x.d}</span>${x.example ? ' ' + c.chip('example') : ''}</div></li>`).join('')}</ul></div></section>
 
 <section class="section" id="services"><div class="wrap">
   ${sectionHead(t.services.eyebrow, t.services.title, t.services.lead)}
-  <div class="grid grid--3">${t.services.items.map((s) => `<article class="card svc reveal"><span class="svc__ic">${icon(s.icon)}</span><h3>${s.title}</h3><p>${s.summary}</p><a class="link" href="${c.href('services')}#${s.id}">${t.services.learn}${icon('arrow', 'ic--sm')}</a></article>`).join('')}</div>
+  <div class="grid grid--3 grid--svc">${t.services.items.map((s, i) => `<article class="svc2 reveal">${c.photo(cfg.photos['service-' + s.id], { sizes: '(min-width: 960px) 380px, 92vw' })}<span class="svc2__n">0${i + 1}</span><h3>${s.title}</h3><p>${s.summary}</p><a class="link" href="${c.href('services')}#${s.id}">${t.services.learn}${icon('arrow', 'ic--sm')}</a></article>`).join('')}</div>
 </div></section>
 
 <section class="section section--tint"><div class="wrap">
@@ -194,7 +196,7 @@ export function home(c) {
 
 <section class="section"><div class="wrap">
   ${sectionHead(t.testimonials.eyebrow, t.testimonials.title)}
-  <div class="grid grid--3">${t.testimonials.items.map((x) => `<figure class="card quote reveal"><div class="stars" role="img" aria-label="5/5">${starIcon.repeat(5)}</div><blockquote><p>${x.text}</p></blockquote><figcaption><b>${x.name}</b><span>${x.place} · ${x.project}</span></figcaption></figure>`).join('')}</div>
+  <div class="grid grid--3">${t.testimonials.items.map((x) => `<figure class="quote reveal"><div class="stars" role="img" aria-label="5/5">${starIcon.repeat(5)}</div><blockquote><p>${x.text}</p></blockquote><figcaption><b>${x.name}</b><span>${x.place} · ${x.project}</span></figcaption></figure>`).join('')}</div>
   <p class="note">${t.testimonials.fictiveNote}</p>
 </div></section>
 

@@ -72,4 +72,5 @@ Le logo est un monogramme dessiné dans les gabarits (`src/templates.mjs`, repè
 
 ## Modifier l'apparence ou la structure
 - `src/styles/main.css` : variables de couleurs et d'espacements en tête de fichier ; points de rupture 640, 900, 960 et 1040 px.
+- Le style actuel est « éditorial » (coins droits, boutons rectangulaires noirs, titres en serif léger, photos dominantes) : il est regroupé dans le bloc « Direction artistique éditoriale » de `main.css`. Supprimer ce bloc et remettre `--r` à `22px` redonne un style arrondi, plus « application ».
 - `src/templates.mjs` : une fonction par page. Les pages doivent rester **sans script en ligne** (la politique de sécurité l'interdit) : le JavaScript se met dans `src/scripts/main.js`.
